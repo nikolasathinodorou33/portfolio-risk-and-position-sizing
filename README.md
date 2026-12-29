@@ -90,4 +90,4 @@ I also rewrote the code so that every figure and every number in the report is p
 
 **Stage 2** (position sizing) is entirely my own work.
 
-The code and reports were developed with the help of an AI assistant (Claude, by Anthropic), which I used for programming, checking the calculations and drafting. The analysis choices and conclusions are mine, and I can explain each method.
+Use of AI. After the STAT0011 coursework had been graded (end of second year), at the start of my third year, I used an AI assistant (Claude, by Anthropic) to correct errors in the original code and to help write the code and reports for my own extension (Stage 2: position sizing). The analysis choices and conclusions are mine, and I can explain each method.
